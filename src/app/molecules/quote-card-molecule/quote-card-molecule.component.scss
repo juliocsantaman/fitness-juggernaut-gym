@@ -1,0 +1,24 @@
+:host { display: block; height: 100%; }
+
+.quote {
+  padding: 2rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  position: relative;
+  height: 100%;
+}
+.quote__mark { font-family: var(--font-display); font-size: 4rem; color: var(--volt); line-height: 0.6; }
+.quote p { margin: 0.8rem 0 1.4rem; }
+.quote__who { display: flex; align-items: center; gap: 0.9rem; }
+.quote__av {
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--volt), var(--ember));
+  color: var(--ink);
+  font-weight: 800;
+}
+.quote__who strong { display: block; }
+.quote__who span { color: var(--muted); font-size: 0.85rem; }
+.stars { color: var(--volt); letter-spacing: 2px; }

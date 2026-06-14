@@ -1,0 +1,58 @@
+:host { display: flex; }
+
+.program {
+  position: relative;
+  flex: 1;
+  padding: 2.2rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+.program:hover { transform: translateY(-10px); border-color: var(--c, var(--volt)); }
+
+.program__ico {
+  width: 64px; height: 64px;
+  border-radius: 18px;
+  display: grid; place-items: center;
+  font-size: 1.9rem;
+  background: color-mix(in srgb, var(--c, var(--volt)) 16%, transparent);
+  color: var(--c, var(--volt));
+  margin-bottom: 1.4rem;
+  transition: transform 0.4s ease;
+}
+.program:hover .program__ico { transform: rotate(-8deg) scale(1.08); }
+
+.program h3 { font-family: var(--font-head); font-size: 1.45rem; margin-bottom: 0.7rem; }
+.program p { color: var(--muted); flex: 1; }
+
+.program__tag {
+  margin-top: 1.4rem;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--c, var(--volt));
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.program__num {
+  position: absolute;
+  top: 1.2rem; right: 1.4rem;
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  color: rgba(255, 255, 255, 0.06);
+}
+.program::after {
+  content: '';
+  position: absolute;
+  inset: auto -40% -70% auto;
+  width: 260px; height: 260px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c, var(--volt)) 28%, transparent), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+.program:hover::after { opacity: 1; }

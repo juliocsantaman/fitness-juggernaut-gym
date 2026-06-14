@@ -1,0 +1,16 @@
+<section class="section stats">
+  <div class="container">
+    <div class="stats__grid">
+      @for (s of stats; track s.label; let i = $index) {
+        <app-stat-card-molecule
+          appReveal
+          [revealDelay]="i * 110"
+          [value]="s.value"
+          [suffix]="s.suffix"
+          [prefix]="s.prefix"
+          [label]="s.label"
+        />
+      }
+    </div>
+  </div>
+</section>

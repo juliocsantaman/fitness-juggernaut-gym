@@ -1,0 +1,9 @@
+<form (submit)="$event.preventDefault()">
+  <app-text-input-atom
+    type="email"
+    placeholder="Tu correo"
+    ariaLabel="Correo"
+    [required]="true"
+  ></app-text-input-atom>
+  <app-button-atom type="submit" variant="primary">→</app-button-atom>
+</form>

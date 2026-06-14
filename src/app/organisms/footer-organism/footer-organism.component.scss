@@ -1,0 +1,40 @@
+.footer {
+  background: var(--ink-2);
+  border-top: 1px solid var(--line);
+  padding-block: 4rem 2rem;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.4fr;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Encabezado de la columna newsletter (las demás usan la molécula) */
+.footer__news-col h4 {
+  font-family: var(--font-head);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+.footer__news-text { margin: 0; }
+
+/* Enlaces proyectados desde este organismo */
+.footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.7rem; }
+.footer a { color: var(--muted); transition: color 0.25s ease; }
+.footer a:hover { color: var(--volt); }
+
+.footer__brand p { color: var(--muted); max-width: 34ch; margin-top: 1rem; }
+.footer__socials { display: flex; gap: 0.7rem; margin-top: 1.4rem; }
+
+.footer__bar {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 820px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .footer__grid { grid-template-columns: 1fr; } }

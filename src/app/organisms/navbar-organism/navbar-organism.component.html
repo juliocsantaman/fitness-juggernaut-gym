@@ -1,0 +1,21 @@
+<header class="nav" [class.scrolled]="scrolled()" [class.open]="open()">
+  <div class="container nav__inner">
+    <app-logo-atom href="#top" (click)="close()" />
+
+    <nav>
+      <ul class="nav__links">
+        @for (link of links; track link.href) {
+          <li><a [href]="link.href" (click)="close()">{{ link.label }}</a></li>
+        }
+      </ul>
+    </nav>
+
+    <div class="nav__cta">
+      <app-button-atom variant="ghost" href="#planes">Ingresar</app-button-atom>
+      <app-button-atom variant="primary" href="#unete">Únete ya</app-button-atom>
+      <button class="nav__burger" (click)="toggle()" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>

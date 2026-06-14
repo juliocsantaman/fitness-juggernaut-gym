@@ -1,0 +1,31 @@
+:host { display: block; }
+
+.stat {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+.stat:hover { transform: translateY(-8px); border-color: var(--volt); }
+.stat::before {
+  content: '';
+  position: absolute;
+  inset: auto -30% -60% -30%;
+  height: 120px;
+  background: radial-gradient(circle, rgba(216, 255, 62, 0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.stat:hover::before { opacity: 1; }
+.stat__num {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5vw, 3.6rem);
+  color: var(--volt);
+  line-height: 1;
+}
+.stat__label { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; letter-spacing: 0.04em; }

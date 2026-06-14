@@ -1,0 +1,14 @@
+<section class="section trainers" id="coaches">
+  <span class="orb" style="width:380px;height:380px;left:-100px;top:20%;background:var(--violet)"></span>
+  <div class="container trainers__inner">
+    <app-section-header-molecule kicker="El equipo">
+      Coaches que <span class="text-volt">te empujan</span>
+    </app-section-header-molecule>
+
+    <div class="trainers__grid">
+      @for (c of coaches; track c.name; let i = $index) {
+        <app-coach-card-molecule appReveal="zoom" [revealDelay]="i * 100" [coach]="c" />
+      }
+    </div>
+  </div>
+</section>

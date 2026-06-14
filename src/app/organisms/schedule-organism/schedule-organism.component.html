@@ -1,0 +1,34 @@
+<section class="section schedule" id="horario">
+  <div class="container">
+    <app-section-header-molecule kicker="Horario semanal">
+      Siempre hay un <span class="text-volt">hueco</span> para ti
+    </app-section-header-molecule>
+
+    <div class="sched__wrap" appReveal>
+      <table class="sched">
+        <thead>
+          <tr>
+            <th>Hora</th>
+            @for (d of days; track d) { <th>{{ d }}</th> }
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of rows; track row.time) {
+            <tr>
+              <td class="time">{{ row.time }}</td>
+              @for (cell of row.cells; track $index) {
+                <td>
+                  @if (cell) {
+                    <span class="cls" [class]="'cls--' + cell.type">{{ cell.name }}</span>
+                  } @else {
+                    <span class="cls cls--off">—</span>
+                  }
+                </td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

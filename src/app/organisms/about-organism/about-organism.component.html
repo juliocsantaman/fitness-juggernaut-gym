@@ -1,0 +1,29 @@
+<section class="section about" id="nosotros">
+  <div class="container about__layout">
+    <div class="about__media" appReveal="left">
+      <div class="about__frame"><span class="big-emoji">🏋️</span></div>
+      <div class="about__chip">Desde 2014</div>
+    </div>
+
+    <div appReveal="right">
+      <app-kicker-atom>Quiénes somos</app-kicker-atom>
+      <h2 class="h-section about__title">
+        No vendemos máquinas,<br /><span class="text-volt">forjamos</span> personas
+      </h2>
+      <p class="lead">
+        En Fitness Juggernaut Gym creemos que cada entrenamiento es una
+        oportunidad de superarte. Combinamos ciencia del deporte, tecnología
+        y una comunidad brutalmente motivadora para que alcances tu mejor
+        versión.
+      </p>
+
+      <ul class="about__list">
+        @for (item of bullets; track item) {
+          <li><span class="check">✓</span><span [innerHTML]="item"></span></li>
+        }
+      </ul>
+
+      <app-button-atom variant="primary" href="#unete" class="about__cta">Conoce el método →</app-button-atom>
+    </div>
+  </div>
+</section>

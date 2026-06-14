@@ -1,0 +1,9 @@
+.programs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.programs__lead { margin-bottom: 0.4rem; }
+
+@media (max-width: 920px) { .programs__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .programs__grid { grid-template-columns: 1fr; } }

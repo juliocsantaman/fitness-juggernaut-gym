@@ -1,0 +1,10 @@
+.testi { position: relative; overflow: hidden; }
+.testi__inner { position: relative; z-index: 2; }
+.testi__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+@media (max-width: 920px) {
+  .testi__grid { grid-template-columns: 1fr; }
+}

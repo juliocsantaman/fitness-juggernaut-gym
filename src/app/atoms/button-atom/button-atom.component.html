@@ -1,0 +1,11 @@
+<ng-template #label><ng-content></ng-content></ng-template>
+
+@if (href) {
+  <a [href]="href" [class]="cls">
+    <ng-container [ngTemplateOutlet]="label"></ng-container>
+  </a>
+} @else {
+  <button [type]="type" [class]="cls">
+    <ng-container [ngTemplateOutlet]="label"></ng-container>
+  </button>
+}

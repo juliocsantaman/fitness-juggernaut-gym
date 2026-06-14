@@ -1,0 +1,22 @@
+<section class="section programs" id="programas">
+  <div class="container">
+    <app-section-header-molecule kicker="Nuestros programas">
+      Entrena a <span class="text-volt">tu</span> manera
+      <p lead class="lead programs__lead">
+        Disciplinas para cada objetivo: quema grasa, gana fuerza, mejora tu
+        movilidad o simplemente libera estrés.
+      </p>
+    </app-section-header-molecule>
+
+    <div class="programs__grid">
+      @for (p of programs; track p.title; let i = $index) {
+        <app-program-card-molecule
+          appReveal
+          [revealDelay]="i * 90"
+          [program]="p"
+          [index]="i"
+        />
+      }
+    </div>
+  </div>
+</section>

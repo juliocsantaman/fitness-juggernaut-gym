@@ -1,0 +1,49 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <app-logo-atom href="#top" />
+        <p>
+          Forjamos cuerpos y mentes imparables desde 2014. Entrena duro,
+          vive fuerte.
+        </p>
+        <div class="footer__socials">
+          <app-social-link-atom href="#" label="Instagram" variant="footer">ig</app-social-link-atom>
+          <app-social-link-atom href="#" label="Facebook" variant="footer">fb</app-social-link-atom>
+          <app-social-link-atom href="#" label="TikTok" variant="footer">tt</app-social-link-atom>
+          <app-social-link-atom href="#" label="YouTube" variant="footer">yt</app-social-link-atom>
+        </div>
+      </div>
+
+      <app-footer-column-molecule title="Explora">
+        <ul>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#horario">Horario</a></li>
+        </ul>
+      </app-footer-column-molecule>
+
+      <app-footer-column-molecule title="Contacto">
+        <ul>
+          <li><a href="tel:+15550100">+1 (555) 010-0100</a></li>
+          <li><a href="mailto:hola@juggernaut.gym">hola&#64;juggernaut.gym</a></li>
+          <li>Av. del Hierro 1200</li>
+          <li>Lun–Dom · 24/7</li>
+        </ul>
+      </app-footer-column-molecule>
+
+      <div class="footer__news-col">
+        <h4>Newsletter</h4>
+        <p class="muted footer__news-text">Tips, retos y promos directo a tu correo.</p>
+        <app-newsletter-form-molecule />
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <span>© {{ year }} Fitness Juggernaut Gym. Todos los derechos reservados.</span>
+      <span>Hecho con 💪 y mucho sudor.</span>
+    </div>
+  </div>
+</footer>

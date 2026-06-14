@@ -1,0 +1,35 @@
+.cta {
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(600px 400px at 50% 0%, rgba(216, 255, 62, 0.18), transparent 60%),
+    var(--ink);
+}
+.cta__panel {
+  position: relative;
+  border-radius: 40px;
+  padding: clamp(3rem, 8vw, 6rem);
+  background: linear-gradient(135deg, var(--volt), var(--volt-deep));
+  color: var(--ink);
+  overflow: hidden;
+}
+.cta__panel::before {
+  content: '';
+  position: absolute;
+  inset: -50% -10% auto auto;
+  width: 380px; height: 380px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  animation: floaty 8s ease-in-out infinite;
+}
+.cta__panel h2 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  position: relative;
+}
+.cta__panel p { position: relative; max-width: 50ch; margin: 1rem auto 2rem; font-weight: 500; }
+
+/* El kicker centrado dentro del panel claro */
+.cta__panel app-kicker-atom { display: inline-flex; justify-content: center; }

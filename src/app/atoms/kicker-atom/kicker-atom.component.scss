@@ -1,0 +1,16 @@
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--volt);
+}
+.kicker::before {
+  content: '';
+  width: 30px; height: 2px;
+  background: currentColor;
+}

@@ -1,0 +1,35 @@
+.schedule { background: var(--ink-2); }
+.sched__wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+.sched {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+.sched th, .sched td {
+  padding: 1.1rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.sched thead th {
+  font-family: var(--font-head);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  color: var(--volt);
+  background: var(--surface);
+}
+.sched tbody tr { transition: background 0.25s ease; }
+.sched tbody tr:hover { background: var(--surface); }
+.sched .time { font-family: var(--font-head); font-weight: 700; color: var(--text); white-space: nowrap; }
+.sched .cls {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.cls--hiit { background: rgba(255, 77, 23, 0.16); color: var(--ember); }
+.cls--str { background: rgba(216, 255, 62, 0.16); color: var(--volt); }
+.cls--yoga { background: rgba(46, 230, 214, 0.16); color: var(--cyan); }
+.cls--box { background: rgba(122, 91, 255, 0.18); color: var(--violet); }
+.cls--off { color: var(--muted-2); }

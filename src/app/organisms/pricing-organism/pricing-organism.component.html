@@ -1,0 +1,29 @@
+<section class="section pricing" id="planes">
+  <div class="wave-top" aria-hidden="true">
+    <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+      <path d="M0,40 C300,90 600,0 900,40 C1050,60 1150,30 1200,40 L1200,0 L0,0 Z" fill="#0a0b0f"></path>
+    </svg>
+  </div>
+
+  <div class="container">
+    <app-section-header-molecule kicker="Membresías" [centered]="true">
+      Elige tu <span class="text-volt">nivel</span>
+      <p lead class="lead pricing__lead">
+        Sin permanencia obligatoria. Cancela cuando quieras. Tu primera semana
+        es siempre gratis.
+      </p>
+    </app-section-header-molecule>
+
+    <div class="pricing__grid">
+      @for (p of plans; track p.name; let i = $index) {
+        <app-plan-card-molecule appReveal [revealDelay]="i * 120" [plan]="p" />
+      }
+    </div>
+  </div>
+
+  <div class="wave-bottom" aria-hidden="true">
+    <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+      <path d="M0,40 C300,90 600,0 900,40 C1050,60 1150,30 1200,40 L1200,0 L0,0 Z" fill="#101119"></path>
+    </svg>
+  </div>
+</section>

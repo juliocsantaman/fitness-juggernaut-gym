@@ -1,0 +1,18 @@
+<section class="section testi">
+  <span class="orb" style="width:360px;height:360px;right:-80px;top:10%;background:var(--ember)"></span>
+  <div class="container testi__inner">
+    <app-section-header-molecule kicker="Historias reales" [centered]="true">
+      Lo que dice la <span class="text-volt">manada</span>
+    </app-section-header-molecule>
+
+    <div class="testi__grid">
+      @for (t of testimonials; track t.name; let i = $index) {
+        <app-quote-card-molecule
+          appReveal
+          [revealDelay]="i * 120"
+          [quote]="t"
+        />
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+.trainers { position: relative; background: var(--ink-2); overflow: hidden; }
+.trainers__inner { position: relative; z-index: 2; }
+.trainers__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+}
+@media (max-width: 920px) { .trainers__grid { grid-template-columns: repeat(2, 1fr); } }

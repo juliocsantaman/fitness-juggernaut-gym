@@ -1,0 +1,17 @@
+<article class="plan" [class.plan--featured]="plan.featured">
+  @if (plan.featured) {
+    <span class="plan__flag">Más popular</span>
+  }
+  <div class="plan__name">{{ plan.name }}</div>
+  <div class="plan__price">{{ plan.price }}<small>/{{ plan.period }}</small></div>
+  <ul class="plan__feats">
+    @for (f of plan.feats; track f.text) {
+      <li [class.off]="!f.on">{{ f.text }}</li>
+    }
+  </ul>
+  <app-button-atom
+    [variant]="plan.featured ? 'primary' : 'ghost'"
+    href="#unete"
+    [full]="true"
+  >{{ plan.cta }}</app-button-atom>
+</article>

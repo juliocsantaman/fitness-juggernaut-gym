@@ -1,0 +1,9 @@
+<div class="section-head" [class.is-center]="centered">
+  <div class="section-head__main">
+    <app-kicker-atom>{{ kicker }}</app-kicker-atom>
+    <h2 class="h-section">
+      <ng-content></ng-content>
+    </h2>
+  </div>
+  <ng-content select="[lead]"></ng-content>
+</div>
